@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import OSHeader from '@/components/os/OSHeader';
@@ -65,6 +66,9 @@ export default function Home() {
           {/* Main Content */}
           <main className="flex-1 overflow-y-auto">
             <div className="p-4 lg:p-6">
+              <Link href="/operations" className="mb-4 inline-block rounded-lg border border-emerald-700 px-4 py-2 text-sm text-emerald-300">
+                운영 콘솔
+              </Link>
               <AnimatePresence mode="wait">
                 {/* System Detail View */}
                 {currentSystem && (
