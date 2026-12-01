@@ -64,6 +64,8 @@ self.addEventListener('activate', (event) => {
 // 페치 이벤트
 self.addEventListener('fetch', (event) => {
     const url = new URL(event.request.url);
+    if (event.request.method !== 'GET' || url.origin !== self.location.origin ||
+        url.pathname.startsWith('/api/operations/')) return;
 
     // API 요청: Network First
     if (CACHE_STRATEGIES.networkFirst.some(path => url.pathname.startsWith(path))) {

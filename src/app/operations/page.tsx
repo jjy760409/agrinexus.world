@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import OperationsInbox from './OperationsInbox';
 import { useState, type FormEvent } from 'react';
 import { providers, scenarios, type Scenario } from '@/lib/operations/scenarios';
 
@@ -44,6 +45,8 @@ export default function OperationsPage() {
           <h1 className="text-3xl font-semibold sm:text-4xl">AgriNexus 운영 콘솔</h1>
           <p className="text-slate-300">시뮬레이션 · 장비 동작과 외부 발송 없이 운영 절차를 검증합니다.</p>
         </header>
+
+        <OperationsInbox />
 
         <section className="space-y-3" aria-label="시뮬레이션 시나리오">
           <h2 className="text-lg font-semibold">시나리오</h2>

@@ -20,13 +20,12 @@ const inter = Inter({
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
   themeColor: "#00ff88",
 };
 
 export const metadata: Metadata = {
-  title: "AgriNexus World OS | 초지능 스마트팜 운영체제",
-  description: "전세계 최초 500+ 초지능 에이전트 기반 완전 자동화 스마트팜 운영체제. 실시간 협업, 자가 진화, 글로벌 최적화.",
+  title: "AgriNexus World OS | 스마트팜 운영",
+  description: "스마트팜과 로봇의 운영 사례를 시뮬레이션하고 창업자가 업무를 검토하는 콘솔입니다.",
   keywords: ["스마트팜", "AI", "IoT", "자동화", "농업기술", "초지능", "AGI", "에이전트"],
   authors: [{ name: "AgriNexus Team" }],
   manifest: "/manifest.json",
@@ -49,7 +48,6 @@ export default function RootLayout({
   return (
     <html lang="ko">
       <head>
-        <link rel="manifest" href="/manifest.json" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
       </head>
